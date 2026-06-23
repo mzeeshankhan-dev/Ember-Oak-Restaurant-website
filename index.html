@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember & Oak | Fine Dining Restaurant</title>
+
+  <meta name="description" content="Ember & Oak is a luxury fine-dining restaurant serving modern cuisine crafted with 20+ years of culinary mastery. Reserve your table today." />
+  <meta name="keywords" content="luxury restaurant, fine dining, book a table, gourmet food, restaurant near me" />
+  <meta property="og:title" content="Ember & Oak | Fine Dining Restaurant" />
+  <meta property="og:description" content="Good Food, Good Mood — Experience modern luxury dining." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__mark">E<span>&amp;</span>O</div>
+  </div>
+
+  <!-- ================= CUSTOM CURSOR DOT (decorative) ================= -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Ember & Oak Home">
+        <span class="navbar__logo-mark">E<span class="amp">&amp;</span>O</span>
+        <span class="navbar__logo-text">Ember <em>&amp;</em> Oak</span>
+      </a>
+
+      <nav class="navbar__nav" id="primaryNav">
+        <ul class="navbar__links">
+          <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav>About</a></li>
+          <li><a href="#menu" class="nav-link" data-nav>Menu</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav>Gallery</a></li>
+          <li><a href="#reviews" class="nav-link" data-nav>Reviews</a></li>
+          <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#reservation" class="btn btn--gold navbar__cta">Book a Table</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MOBILE MENU ================= -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__links">
+      <li><a href="#home" data-nav-mobile>Home</a></li>
+      <li><a href="#about" data-nav-mobile>About</a></li>
+      <li><a href="#menu" data-nav-mobile>Menu</a></li>
+      <li><a href="#gallery" data-nav-mobile>Gallery</a></li>
+      <li><a href="#reviews" data-nav-mobile>Reviews</a></li>
+      <li><a href="#contact" data-nav-mobile>Contact</a></li>
+    </ul>
+    <a href="#reservation" class="btn btn--gold mobile-menu__cta" data-nav-mobile>Book a Table</a>
+    <div class="mobile-menu__social">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+  </div>
+  <div class="mobile-menu__backdrop" id="mobileBackdrop"></div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop" alt="Exquisite plated fine-dining dish" loading="eager" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__noise" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <p class="eyebrow reveal-up">Est. 2004 &mdash; Fine Dining Restaurant</p>
+      <h1 class="hero__title reveal-up" style="--d:0.08s">
+        Where Every Meal,<br /><span class="text-gold"> Becomes a Memory</span>
+      </h1>
+      <p class="hero__desc reveal-up" style="--d:0.16s">
+       Experience exceptional cuisine, elegant ambiance, and unforgettable flavors crafted by passionate chefs using the finest ingredients.
+      </p>
+      <div class="hero__actions reveal-up" style="--d:0.24s">
+        <a href="#menu" class="btn btn--gold">Order Now</a>
+        <a href="#menu" class="btn btn--outline">View Menu</a>
+      </div>
+    </div>
+
+    <div class="hero__badge reveal-up" style="--d:0.32s">
+      <span class="hero__badge-number">20+</span>
+      <span class="hero__badge-label">Years of<br />Culinary Excellence</span>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll to About section">
+      <span><i class="fa-solid fa-arrow-down-long"></i></span>
+      Scroll
+    </a>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__visual reveal-on-scroll">
+        <div class="about__img-main">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop" alt="Ember & Oak restaurant dining hall interior" loading="lazy" />
+        </div>
+        <div class="about__img-chef">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=800&auto=format&fit=crop" alt="Head chef plating a signature dish" loading="lazy" />
+          <span class="about__chef-tag">Chef Antoine Marchetti<br /><em>Executive Chef</em></span>
+        </div>
+        <div class="about__frame" aria-hidden="true"></div>
+      </div>
+
+      <div class="about__copy reveal-on-scroll">
+        <p class="eyebrow">Our Story</p>
+        <h2 class="section-title">Two decades of flavor, <span class="text-gold">crafted with intention</span></h2>
+        <p class="about__text">
+          Ember &amp; Oak opened its doors in 2004 with a single conviction: that luxury dining should feel personal, not performative. What began as a twelve-table dining room has grown into one of the city's most celebrated culinary addresses &mdash; without ever losing the warmth that started it all.
+        </p>
+        <p class="about__text">
+          Every dish on our table is the result of patience: slow reductions, hand-selected produce from local growers, and a kitchen brigade that treats repetition as the path to mastery. We don't chase trends. We refine classics until they feel inevitable.
+        </p>
+
+        <div class="about__stats">
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="20" data-suffix="+">0</span>
+            <span class="stat-card__label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="14" data-suffix="">0</span>
+            <span class="stat-card__label">Expert Chefs</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="98" data-suffix="%">0</span>
+            <span class="stat-card__label">Customer Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU SECTION ================= -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow">The Tasting List</p>
+        <h2 class="section-title">Our Popular <span class="text-gold">Menu</span></h2>
+        <p class="section-sub">Each dish is numbered, dated, and developed in-house &mdash; a working record of what our kitchen does best.</p>
+      </div>
+
+      <div class="menu__filters reveal-on-scroll" id="menuFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pizza">Pizza</button>
+        <button class="filter-btn" data-filter="burger">Burger</button>
+        <button class="filter-btn" data-filter="pasta">Pasta</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+
+      <div class="menu__grid" id="menuGrid"><!-- injected by JS --></div>
+    </div>
+  </section>
+
+  <!-- ================= SPECIAL OFFERS ================= -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow">Limited Time</p>
+        <h2 class="section-title">Special <span class="text-gold">Offers</span></h2>
+      </div>
+
+      <div class="offers__grid">
+        <article class="offer-card reveal-on-scroll">
+          <span class="offer-card__tag">Weekday Special</span>
+          <h3 class="offer-card__value">20<span>%</span></h3>
+          <p class="offer-card__title">Off Your First Visit</p>
+          <p class="offer-card__desc">Valid Monday&ndash;Thursday on à la carte orders. Show this offer at check-in to redeem.</p>
+          <a href="#reservation" class="offer-card__link">Claim Offer <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="offer-card offer-card--featured reveal-on-scroll">
+          <span class="offer-card__tag">Most Popular</span>
+          <h3 class="offer-card__value">Free</h3>
+          <p class="offer-card__title">Signature Drink Pairing</p>
+          <p class="offer-card__desc">Complimentary handcrafted beverage with any tasting menu booking for two or more guests.</p>
+          <a href="#reservation" class="offer-card__link">Claim Offer <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="offer-card reveal-on-scroll">
+          <span class="offer-card__tag">Weekend Deal</span>
+          <h3 class="offer-card__value">Family</h3>
+          <p class="offer-card__title">4-Course Sharing Deal</p>
+          <p class="offer-card__desc">A generous family-style spread designed for four, served Friday through Sunday evenings.</p>
+          <a href="#reservation" class="offer-card__link">Claim Offer <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY SECTION ================= -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow">Visual Menu</p>
+        <h2 class="section-title">Food <span class="text-gold">Gallery</span></h2>
+        <p class="section-sub">A glimpse of what leaves our kitchen pass every evening.</p>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1400&auto=format&fit=crop" data-caption="Seared duck breast, cherry jus">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=700&auto=format&fit=crop" alt="Seared duck breast plated dish" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1432139509613-5c4255815697?q=80&w=1400&auto=format&fit=crop" data-caption="Heirloom tomato carpaccio">
+          <img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?q=80&w=700&auto=format&fit=crop" alt="Heirloom tomato carpaccio dish" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1400&auto=format&fit=crop" data-caption="Handmade tagliatelle, black truffle">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=700&auto=format&fit=crop" alt="Handmade pasta with truffle" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1400&auto=format&fit=crop" data-caption="Charcoal grilled wagyu">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=700&auto=format&fit=crop" alt="Grilled wagyu steak dish" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1400&auto=format&fit=crop" data-caption="Dark chocolate fondant">
+          <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=700&auto=format&fit=crop" alt="Dark chocolate dessert" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1400&auto=format&fit=crop" data-caption="Barrel-aged cocktail service">
+          <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=700&auto=format&fit=crop" alt="Cocktail being prepared" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=1400&auto=format&fit=crop" data-caption="Slow-baked sourdough, cultured butter">
+          <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?q=80&w=700&auto=format&fit=crop" alt="Fresh sourdough bread" loading="lazy" />
+        </button>
+        <button class="gallery__item reveal-on-scroll" data-img="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1400&auto=format&fit=crop" data-caption="Chef's tasting plate, evening service">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=700&auto=format&fit=crop" alt="Chef tasting plate" loading="lazy" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close image preview"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow">Guest Notes</p>
+        <h2 class="section-title">What Our <span class="text-gold">Guests Say</span></h2>
+      </div>
+
+      <div class="swiper reviewsSwiper reveal-on-scroll">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">"Every course felt deliberate. The truffle tagliatelle alone is worth the reservation wait &mdash; easily the best meal we've had this year."</p>
+              <div class="review-card__person">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop" alt="Portrait of Sarah Bennett" loading="lazy" />
+                <div>
+                  <span class="review-card__name">Sarah Bennett</span>
+                  <span class="review-card__role">Food Critic, The Daily Table</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">"From the moment we sat down, the service matched the food &mdash; quiet, attentive, never rushed. The wagyu was perfectly charred."</p>
+              <div class="review-card__person">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Portrait of James Okafor" loading="lazy" />
+                <div>
+                  <span class="review-card__name">James Okafor</span>
+                  <span class="review-card__role">Regular Guest</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">"Celebrated our anniversary here for the third year running. The chef sent out a surprise dessert and it made the whole night."</p>
+              <div class="review-card__person">
+                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop" alt="Portrait of Priya Nandwani" loading="lazy" />
+                <div>
+                  <span class="review-card__name">Priya Nandwani</span>
+                  <span class="review-card__role">Anniversary Guest</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p class="review-card__text">"A genuinely special room. Dim lighting, gold details everywhere, and food that actually lives up to the atmosphere."</p>
+              <div class="review-card__person">
+                <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=200&auto=format&fit=crop" alt="Portrait of Marcus Lee" loading="lazy" />
+                <div>
+                  <span class="review-card__name">Marcus Lee</span>
+                  <span class="review-card__role">First-time Guest</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESERVATION SECTION ================= -->
+  <section class="reservation" id="reservation">
+    <div class="reservation__bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop" alt="" loading="lazy" />
+    </div>
+    <div class="container reservation__grid">
+      <div class="reservation__copy reveal-on-scroll">
+        <p class="eyebrow">Reserve a Table</p>
+        <h2 class="section-title">Book Your <span class="text-gold">Evening</span></h2>
+        <p class="section-sub">Tell us when you'd like to join us and we'll have your table ready, candle lit and all.</p>
+        <ul class="reservation__list">
+          <li><i class="fa-solid fa-clock"></i> Open daily &mdash; 5:00 PM to 11:30 PM</li>
+          <li><i class="fa-solid fa-users"></i> Private dining available for parties of 8+</li>
+          <li><i class="fa-solid fa-phone"></i> Or call us directly at +1 (555) 982-3310</li>
+        </ul>
+      </div>
+
+      <form class="reservation__form reveal-on-scroll" id="reservationForm" novalidate>
+        <h3 class="reservation__form-title">Reservation Details</h3>
+
+        <div class="form-row">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+          <span class="form-error" data-error-for="fullName"></span>
+        </div>
+
+        <div class="form-row form-row--split">
+          <div>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <span class="form-error" data-error-for="email"></span>
+          </div>
+          <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required />
+            <span class="form-error" data-error-for="phone"></span>
+          </div>
+        </div>
+
+        <div class="form-row form-row--split">
+          <div>
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required />
+            <span class="form-error" data-error-for="date"></span>
+          </div>
+          <div>
+            <label for="time">Time</label>
+            <input type="time" id="time" name="time" required />
+            <span class="form-error" data-error-for="time"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5 Guests</option>
+            <option value="6+">6+ Guests</option>
+          </select>
+          <span class="form-error" data-error-for="guests"></span>
+        </div>
+
+        <button type="submit" class="btn btn--gold reservation__submit">Confirm Reservation</button>
+
+        <div class="form-success" id="formSuccess">
+          <i class="fa-solid fa-circle-check"></i>
+          <div>
+            <strong>Reservation request received.</strong>
+            <span>We'll confirm your table by email shortly.</span>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head reveal-on-scroll">
+        <p class="eyebrow">Find Us</p>
+        <h2 class="section-title">Get In <span class="text-gold">Touch</span></h2>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__cards reveal-on-scroll">
+          <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span class="contact-card__label">Phone</span>
+              <span class="contact-card__value">+1 (555) 982-3310</span>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">reservations@ember&oak.com</span>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span class="contact-card__label">Address</span>
+              <span class="contact-card__value">221 Madison Avenue, New York, NY 10016</span>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <span class="contact-card__label">Business Hours</span>
+              <span class="contact-card__value">Mon&ndash;Sun &middot; 5:00 PM &ndash; 11:30 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__map reveal-on-scroll">
+          <iframe
+            title="Restaurant location map"
+            src="https://www.google.com/maps?q=Madison+Avenue+New+York&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo">
+          <span class="navbar__logo-mark">E<span class="amp">&amp;</span>O</span>
+          <span class="navbar__logo-text">Ember <em>&amp;</em> Oak</span>
+        </a>
+        <p>Modern luxury dining, crafted with twenty years of quiet obsession over every plate.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Visit Us</h4>
+        <ul>
+          <li>221 Madison Avenue</li>
+          <li>New York, NY 10016</li>
+          <li>+1 (555) 982-3310</li>
+          <li>reservations@ember&oak.com</li>
+        </ul>
+      </div>
+
+      <div class="footer__newsletter">
+        <h4>Newsletter</h4>
+        <p>Seasonal menus and private events, sent occasionally, never spammed.</p>
+        <form id="newsletterForm" class="newsletter-form" novalidate>
+          <input type="email" id="newsletterEmail" placeholder="Your email address" required />
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <span class="newsletter-success" id="newsletterSuccess">Subscribed &mdash; welcome aboard.</span>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Ember &amp; Oak Restaurant. All rights reserved.</p>
+      <p>Developer: Muhammad Zeeshan Khan</p>
+      <p>Designed for fine dining experiences.</p>
+    </div>
+  </footer>
+
+  <!-- ================= BACK TO TOP ================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
