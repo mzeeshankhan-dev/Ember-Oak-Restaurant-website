@@ -1,0 +1,239 @@
+/* ---------- 15. RESERVATION ---------- */
+.reservation {
+    position: relative;
+    padding: var(--section-pad-y) 0;
+    background: var(--color-bg-alt);
+    overflow: hidden;
+}
+
+.reservation__bg {
+    position: absolute;
+    inset: 0;
+    opacity: 0.1;
+}
+
+.reservation__bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.reservation__grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 6rem;
+    align-items: start;
+}
+
+.reservation__list {
+    margin-top: 3.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.reservation__list li {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    font-size: var(--fs-body-md);
+    color: var(--color-grey);
+}
+
+.reservation__list i {
+    color: var(--color-gold);
+    font-size: 1.6rem;
+    width: 2.4rem;
+}
+
+.reservation__form {
+    background: var(--color-bg-card);
+    border: 0.1rem solid var(--color-line);
+    border-radius: var(--radius-md);
+    padding: 4rem;
+    position: relative;
+}
+
+.reservation__form-title {
+    font-size: 2.4rem;
+    margin-bottom: 2.8rem;
+    color: var(--color-white);
+}
+
+.form-row {
+    margin-bottom: 2rem;
+}
+
+.form-row--split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.6rem;
+}
+
+.form-row label {
+    display: block;
+    font-size: 1.25rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-grey);
+    margin-bottom: 0.8rem;
+}
+
+.form-row input,
+.form-row select {
+    width: 100%;
+    background: var(--color-bg-alt);
+    border: 0.1rem solid var(--color-line);
+    border-radius: var(--radius-sm);
+    padding: 1.3rem 1.6rem;
+    color: var(--color-white);
+    transition: var(--transition-fast);
+}
+
+.form-row select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8' viewBox='0 0 14 8'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23d4a017' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.6rem center;
+}
+
+.form-row input::placeholder {
+    color: var(--color-grey-dim);
+}
+
+.form-row input:focus,
+.form-row select:focus {
+    border-color: var(--color-gold);
+    outline: none;
+}
+
+.form-row input.invalid,
+.form-row select.invalid {
+    border-color: #c0473c;
+}
+
+.form-error {
+    display: block;
+    font-size: 1.2rem;
+    color: #e0695c;
+    margin-top: 0.6rem;
+    min-height: 1.6rem;
+}
+
+.reservation__submit {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1.6rem;
+}
+
+.form-success {
+    display: none;
+    align-items: center;
+    gap: 1.4rem;
+    margin-top: 2rem;
+    padding: 1.6rem 2rem;
+    background: rgba(212, 160, 23, 0.1);
+    border: 0.1rem solid var(--color-gold);
+    border-radius: var(--radius-sm);
+}
+
+.form-success.show {
+    display: flex;
+    animation: revealUp 0.5s ease forwards;
+}
+
+.form-success i {
+    color: var(--color-gold);
+    font-size: 2.2rem;
+}
+
+.form-success strong {
+    display: block;
+    font-size: 1.4rem;
+    color: var(--color-white);
+}
+
+.form-success span {
+    font-size: 1.25rem;
+    color: var(--color-grey);
+}
+
+/* ---------- 16. CONTACT ---------- */
+.contact {
+    padding: var(--section-pad-y) 0;
+    background: var(--color-bg);
+}
+
+.contact__grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 4rem;
+}
+
+.contact__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.4rem;
+    border: 0.1rem solid var(--color-line);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card);
+    transition: var(--transition-base);
+}
+
+.contact-card:hover {
+    border-color: var(--color-gold);
+    transform: translateX(0.6rem);
+}
+
+.contact-card i {
+    font-size: 2rem;
+    color: var(--color-gold);
+    width: 5.2rem;
+    height: 5.2rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 0.1rem solid var(--color-line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-card__label {
+    display: block;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-grey);
+    margin-bottom: 0.4rem;
+}
+
+.contact-card__value {
+    display: block;
+    font-size: 1.55rem;
+    color: var(--color-white);
+    font-weight: 500;
+}
+
+.contact__map {
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 0.1rem solid var(--color-line);
+    min-height: 38rem;
+    filter: grayscale(0.3) contrast(1.1);
+}
+
+.contact__map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 38rem;
+    border: 0;
+}

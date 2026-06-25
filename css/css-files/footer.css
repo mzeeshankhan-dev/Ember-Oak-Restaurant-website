@@ -1,0 +1,166 @@
+/* ---------- 17. FOOTER ---------- */
+.footer {
+    background: var(--color-bg-alt);
+    border-top: 0.1rem solid var(--color-line);
+    padding: 8rem 0 0;
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 4rem;
+    padding-bottom: 6rem;
+}
+
+.footer__brand p {
+    margin: 2rem 0 2.4rem;
+    color: var(--color-grey);
+    font-size: 1.4rem;
+    max-width: 32rem;
+}
+
+.footer__social {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.footer__social a {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    border: 0.1rem solid var(--color-line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-grey);
+    transition: var(--transition-fast);
+}
+
+.footer__social a:hover {
+    border-color: var(--color-gold);
+    color: var(--color-gold);
+    transform: translateY(-0.3rem);
+}
+
+.footer__links h4,
+.footer__newsletter h4 {
+    font-size: 1.6rem;
+    color: var(--color-white);
+    margin-bottom: 2.2rem;
+    font-family: var(--font-body);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.footer__links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.footer__links a,
+.footer__links li {
+    font-size: 1.4rem;
+    color: var(--color-grey);
+    transition: color var(--transition-fast);
+}
+
+.footer__links a:hover {
+    color: var(--color-gold);
+}
+
+.footer__newsletter p {
+    font-size: 1.4rem;
+    color: var(--color-grey);
+    margin-bottom: 1.8rem;
+}
+
+.newsletter-form {
+    display: flex;
+    border: 0.1rem solid var(--color-line);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+    background: transparent;
+    border: 0;
+    padding: 1.3rem 1.6rem;
+    color: var(--color-white);
+    font-size: 1.4rem;
+}
+
+.newsletter-form input::placeholder {
+    color: var(--color-grey-dim);
+}
+
+.newsletter-form button {
+    width: 5rem;
+    background: var(--color-gold);
+    color: #1a1408;
+    font-size: 1.4rem;
+    transition: var(--transition-fast);
+}
+
+.newsletter-form button:hover {
+    background: var(--color-gold-light);
+}
+
+.newsletter-success {
+    display: none;
+    font-size: 1.25rem;
+    color: var(--color-gold);
+    margin-top: 1.2rem;
+}
+
+.newsletter-success.show {
+    display: block;
+    animation: revealUp 0.4s ease forwards;
+}
+
+.footer__bottom {
+    border-top: 0.1rem solid var(--color-line);
+    padding: 2.4rem var(--container-pad);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 1.25rem;
+    color: var(--color-grey-dim);
+    max-width: var(--container-w);
+    margin: 0 auto;
+}
+
+/* ---------- 18. BACK TO TOP ---------- */
+.back-to-top {
+    position: fixed;
+    right: 2.4rem;
+    bottom: 2.4rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    background: var(--color-gold);
+    color: #1a1408;
+    font-size: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 900;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(1rem);
+    transition: var(--transition-base);
+    box-shadow: 0 0.8rem 2rem -0.6rem rgba(212, 160, 23, 0.5);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--color-gold-light);
+    transform: translateY(-0.3rem);
+}

@@ -1,0 +1,274 @@
+/* ===========================================================
+   19. RESPONSIVE — TABLET (≤ 1024px)
+=========================================================== */
+@media (max-width: 1024px) {
+    :root {
+        --section-pad-y: 9rem;
+        --fs-display-xl: 7.2rem;
+        --fs-display-md: 3.8rem;
+    }
+
+    .navbar__links {
+        gap: 2.4rem;
+    }
+
+    .about__grid {
+        gap: 5rem;
+    }
+
+    .menu__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .offers__grid {
+        grid-template-columns: 1fr;
+        gap: 2.4rem;
+        max-width: 50rem;
+        margin: 0 auto;
+    }
+
+    .gallery__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .reservation__grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .contact__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact__map {
+        min-height: 32rem;
+    }
+
+    .contact__map iframe {
+        min-height: 32rem;
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem 3rem;
+    }
+}
+
+/* ===========================================================
+   20. RESPONSIVE — SMALL TABLET / LARGE MOBILE (≤ 860px)
+=========================================================== */
+@media (max-width: 860px) {
+    .navbar__links {
+        display: none;
+    }
+
+    .navbar__cta {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hero__badge {
+        width: 11rem;
+        height: 11rem;
+        right: 4%;
+        bottom: 8rem;
+    }
+
+    .hero__badge-number {
+        font-size: 2.8rem;
+    }
+
+    .hero__badge-label {
+        font-size: 0.9rem;
+    }
+
+    .about__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about__visual {
+        padding: 1rem 2rem 2rem 0;
+        margin-bottom: 2rem;
+    }
+
+    .about__stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.2rem;
+    }
+
+    .stat-card {
+        padding: 1.8rem 1rem;
+    }
+
+    .stat-card__num {
+        font-size: 3.2rem;
+    }
+
+    .menu__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .gallery__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-row--split {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ===========================================================
+   21. RESPONSIVE — MOBILE (≤ 600px)
+=========================================================== */
+@media (max-width: 600px) {
+    :root {
+        --section-pad-y: 7rem;
+        --container-pad: 2rem;
+        --fs-display-xl: 4.8rem;
+        --fs-display-md: 3.2rem;
+        --fs-display-sm: 2.6rem;
+        --fs-body-lg: 1.7rem;
+    }
+
+    .navbar__logo-text {
+        display: none;
+    }
+
+    .hero {
+        min-height: 58rem;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+    }
+
+    .hero__badge {
+        display: none;
+    }
+
+    .section-head {
+        margin-bottom: 4rem;
+    }
+
+    .about__img-chef {
+        width: 48%;
+    }
+
+    .about__stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .menu__filters {
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 0.6rem;
+    }
+
+    .menu__filters::-webkit-scrollbar {
+        display: none;
+    }
+
+    .filter-btn {
+        flex-shrink: 0;
+    }
+
+    .menu__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .offers__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .review-card {
+        padding: 2.8rem 2rem;
+    }
+
+    .review-card__text {
+        font-size: 1.8rem;
+    }
+
+    .reservation__form {
+        padding: 2.8rem 2rem;
+    }
+
+    .contact-card {
+        padding: 1.8rem;
+        gap: 1.4rem;
+    }
+
+    .contact-card i {
+        width: 4.4rem;
+        height: 4.4rem;
+        font-size: 1.6rem;
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 3.6rem;
+        text-align: left;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .back-to-top {
+        width: 4.4rem;
+        height: 4.4rem;
+        right: 1.6rem;
+        bottom: 1.6rem;
+    }
+
+    .lightbox__nav {
+        width: 4rem;
+        height: 4rem;
+        font-size: 1.6rem;
+    }
+
+    .lightbox__nav--prev {
+        left: 1rem;
+    }
+
+    .lightbox__nav--next {
+        right: 1rem;
+    }
+
+    .lightbox__close {
+        top: 1.6rem;
+        right: 1.6rem;
+        width: 4rem;
+        height: 4rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .gallery__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero__title {
+        font-size: 4rem;
+    }
+}

@@ -1,12 +1,10 @@
-/* ===========================================================
-   NOIR & GOLD — script.js
-   Vanilla JS only (+ Swiper for testimonial carousel)
-=========================================================== */
-
+/*-------------------------------------------------------------
+        Load Main Page
+--------------------------------------------------------------*/
 document.addEventListener('DOMContentLoaded', () => {
 
     /* ---------------------------------------------------------
-       1. PRELOADER
+        Preloader page
     --------------------------------------------------------- */
     const preloader = document.getElementById('preloader');
     window.addEventListener('load', () => {
@@ -18,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ---------------------------------------------------------
-       2. CURSOR GLOW (ambient, desktop only)
+        Cursor glow (ambient, desktop only)
     --------------------------------------------------------- */
     const cursorGlow = document.getElementById('cursorGlow');
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
@@ -29,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ---------------------------------------------------------
-       3. STICKY NAVBAR ON SCROLL
+        STICKY NAVBAR ON SCROLL
     --------------------------------------------------------- */
     const navbar = document.getElementById('navbar');
     const backToTop = document.getElementById('backToTop');
@@ -199,7 +197,7 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'San Marzano tomato, buffalo mozzarella, fresh basil, black truffle shavings.',
             price: '$24',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-1.webp',
         },
         {
             name: 'Smoked Pepperoni Stone-Bake',
@@ -207,7 +205,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Slow-smoked pepperoni, fior di latte, chili honey drizzle on charred crust.',
             price: '$22',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-2.webp',
+
         },
         {
             name: 'Wagyu Signature Burger',
@@ -215,7 +214,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Dry-aged wagyu patty, smoked cheddar, caramelized onion, truffle aioli.',
             price: '$28',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-3.webp',
+
         },
         {
             name: 'Charcoal Brioche Burger',
@@ -223,7 +223,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Black brioche bun, grilled halloumi, rocket, fig jam, balsamic glaze.',
             price: '$21',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-4.webp',
+
         },
         {
             name: 'Black Truffle Tagliatelle',
@@ -231,7 +232,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Hand-cut tagliatelle, wild mushroom ragù, shaved black truffle, parmesan.',
             price: '$26',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1611270629569-8b357cb88da9?q=80&w=687&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-5.webp',
+
         },
         {
             name: 'Lobster Linguine',
@@ -239,7 +241,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Fresh linguine, butter-poached lobster, cherry tomato, white wine bisque.',
             price: '$32',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-6.webp',
+
         },
         {
             name: 'Barrel-Aged Negroni',
@@ -247,7 +250,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'House gin, sweet vermouth, Campari, aged six weeks in charred oak.',
             price: '$16',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1551538827-9c037cb4f32a?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-7.webp',
+
         },
         {
             name: 'Smoked Old Fashioned',
@@ -255,7 +259,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Bourbon, demerara, bitters, finished tableside with applewood smoke.',
             price: '$18',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-8.webp',
+
         },
         {
             name: 'Dark Chocolate Fondant',
@@ -263,7 +268,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Molten Valrhona center, gold leaf, vanilla bean ice cream.',
             price: '$14',
             rating: 5,
-            img: 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-9.webp',
+
         },
         {
             name: 'Burnt Honey Cheesecake',
@@ -271,7 +277,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Caramelized crust, whipped mascarpone, charred honey glaze.',
             price: '$13',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-10.webp',
+
         },
         {
             name: 'Four Cheese Stone-Bake',
@@ -279,7 +286,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Gorgonzola, fontina, parmesan, mozzarella, rosemary-infused honey.',
             price: '$23',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-11.webp',
+
         },
         {
             name: 'Double Smash Cheeseburger',
@@ -287,7 +295,8 @@ document.addEventListener('DOMContentLoaded', () => {
             desc: 'Two smashed patties, American cheese, pickles, signature burger sauce.',
             price: '$19',
             rating: 4,
-            img: 'https://images.unsplash.com/photo-1551615593-ef5fe247e8f7?q=80&w=600&auto=format&fit=crop',
+            img: './assets/menu-dishes/menu-dish-12.webp',
+
         },
     ];
 

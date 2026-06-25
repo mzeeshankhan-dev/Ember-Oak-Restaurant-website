@@ -1,0 +1,330 @@
+/* ---------- 1. CSS VARIABLES (DESIGN TOKENS) ---------- */
+:root {
+    /* Colors */
+    --color-bg: #0d0d0d;
+    --color-bg-alt: #141210;
+    --color-bg-card: #1a1715;
+    --color-gold: #d4a017;
+    --color-gold-light: #f0c659;
+    --color-gold-dim: #8c6a13;
+    --color-white: #f7f5f1;
+    --color-grey: #b8b3ab;
+    --color-grey-dim: #6f6a63;
+    --color-line: rgba(212, 160, 23, 0.16);
+    --color-overlay: rgba(13, 13, 13, 0.78);
+
+    /* Typography */
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'Manrope', sans-serif;
+
+    /* Type scale (rem, base 10px) */
+    --fs-display-xl: 9.6rem;
+    --fs-display-lg: 6rem;
+    --fs-display-md: 4.4rem;
+    --fs-display-sm: 3.2rem;
+    --fs-body-lg: 1.9rem;
+    --fs-body-md: 1.6rem;
+    --fs-body-sm: 1.4rem;
+    --fs-caption: 1.2rem;
+
+    /* Spacing */
+    --section-pad-y: 12rem;
+    --container-w: 122rem;
+    --container-pad: 2.4rem;
+
+    /* Effects */
+    --radius-sm: 0.4rem;
+    --radius-md: 0.8rem;
+    --transition-base: 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+    --transition-fast: 0.25s ease;
+    --shadow-card: 0 2rem 5rem -1.5rem rgba(0, 0, 0, 0.7);
+}
+
+/* ---------- 2. RESET & BASE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-size: var(--fs-body-md);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
+}
+
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: var(--fs-body-md);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 0.01em;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+}
+
+::selection {
+    background: var(--color-gold);
+    color: var(--color-bg);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-gold-dim);
+    border-radius: 1rem;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* ---------- 3. UTILITIES ---------- */
+.container {
+    max-width: var(--container-w);
+    margin: 0 auto;
+    padding: 0 var(--container-pad);
+}
+
+.text-gold {
+    color: var(--color-gold);
+    font-style: italic;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.2rem;
+    font-size: var(--fs-caption);
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+    font-weight: 600;
+    margin-bottom: 1.6rem;
+}
+
+.eyebrow::before {
+    content: '';
+    width: 3.2rem;
+    height: 0.1rem;
+    background: var(--color-gold);
+}
+
+.section-title {
+    font-size: var(--fs-display-md);
+    font-weight: 600;
+    color: var(--color-white);
+    margin-bottom: 2rem;
+}
+
+.section-sub {
+    font-size: var(--fs-body-lg);
+    color: var(--color-grey);
+    max-width: 56rem;
+    font-weight: 300;
+}
+
+.section-head {
+    text-align: center;
+    max-width: 70rem;
+    margin: 0 auto 6.4rem;
+}
+
+.section-head .section-sub {
+    margin: 0 auto;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.6rem 3.2rem;
+    font-size: var(--fs-body-sm);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-radius: var(--radius-sm);
+    transition: var(--transition-base);
+    white-space: nowrap;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn--gold {
+    background: var(--color-gold);
+    color: #1a1408;
+    border: 0.1rem solid var(--color-gold);
+}
+
+.btn--gold:hover {
+    background: var(--color-gold-light);
+    transform: translateY(-0.2rem);
+    box-shadow: 0 1.2rem 2.4rem -0.8rem rgba(212, 160, 23, 0.45);
+}
+
+.btn--outline {
+    background: transparent;
+    color: var(--color-white);
+    border: 0.1rem solid rgba(247, 245, 241, 0.35);
+}
+
+.btn--outline:hover {
+    border-color: var(--color-gold);
+    color: var(--color-gold);
+    transform: translateY(-0.2rem);
+}
+
+/* Scroll reveal */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(2.4rem);
+    animation: revealUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: var(--d, 0s);
+}
+
+@keyframes revealUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(3.2rem);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-on-scroll.in-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ---------- 4. PRELOADER ---------- */
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: var(--color-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.preloader.loaded {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.preloader__mark {
+    font-family: var(--font-display);
+    font-size: 4.8rem;
+    color: var(--color-gold);
+    letter-spacing: 0.1em;
+    animation: pulseFade 1.4s ease-in-out infinite;
+}
+
+.preloader__mark span {
+    color: var(--color-white);
+    font-size: 0.6em;
+    margin: 0 0.2rem;
+}
+
+@keyframes pulseFade {
+
+    0%,
+    100% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ---------- 5. CURSOR GLOW (decorative ambient) ---------- */
+.cursor-glow {
+    position: fixed;
+    width: 40rem;
+    height: 40rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 160, 23, 0.06) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s ease;
+    display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .cursor-glow {
+        display: block;
+    }
+}
